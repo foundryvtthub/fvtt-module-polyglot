@@ -1,1 +1,24 @@
-{}
+{
+	"POLYGLOT": {
+		"GameMasterHasAssignedCharacter": "Sen bir {GM}’sin ve sana bir karakter atanmış durumda. Bu nedenle Polyglot tuhaf davranacaktır. O karakterin atamasını \"Kullanıcın\"dan kaldırmayı düşün.",
+		"DefaultAlphabet": "Varsayılan Alfabe",
+		"FontSettings": "Font Ayarları",
+		"GeneralSettings": "Genel Ayarlar",
+		"LanguageSettings": "Dil Ayarları",
+		"ChatSettings": "Sohbet Ayarları",
+		"General": "Genel",
+		"Languages.title": "Diller",
+		"Languages.hint": "Diller için kullanılan alfabeyi değiştirir.",
+		"Font": "Font",
+		"Fonts": "Fontlar",
+		"FontSize": "Font Boyutu (%)",
+		"KnownLanguages": "Bilinen",
+		"UnknownLanguages": "Bilinmeyen",
+		"RightClickToEnable": "Etkinleştirmek için sağ tıkla",
+		"AlphabeticOnly": "Sadece Alfabetik",
+		"Logographical": "Logografik",
+		"AllowOOC": {
+			"title": "Karakter Dışı Sohbet Mesajlarını Karıştır"
+		}
+	}
+}
